@@ -1,4 +1,4 @@
-**Table of contents**
+Table of contents
 * [Boxes](#boxes)
 * [Layouters](#layouters)
 * [Clearing the float](#clearing-the-float)
@@ -82,4 +82,29 @@ This example shows how the width of each box can be influenced using responsive 
 See it in action: https://codepen.io/floatz/pen/rNVwpmZ
 
 ## Clearing the float
-tbd
+
+By default all boxes float next to each other as long as the sum of all layouters is 100%. In case a box should be manually forced into a new row, floatz overs the follwing classes:
+
+| Layouter           | Description               | Parameter     | Values                                            |
+| ------------------ | ------------------------- | ------------- | ------------------------------------------------- |
+| .flz-clear         | Clears the float of a box |               |                                                   |
+| .flz-clear[-&lt;operator&gt;]-&lt;screensize&gt; | Responsive clearing| operator<br>screensize | Less than equal (*lte*) or greater then equal (*gte*)<br> *XXS, XS, S, M, L, XL, XXL* |
+
+The example shows how the last box is forced into the next line using *.flz-clear*.
+```
+<div class="flz-box flz-33">
+  box 1
+</div>
+<div class="flz-box flz-33">
+  box 2
+</div>
+<div class="flz-box flz-33 flz-clear">
+  box 3
+</div>
+```
+See it in action: https://codepen.io/floatz/pen/MWworBP
+
+TBD:
+* Float of boxes with uneven heights
+* Nesting boxes to clear the float
+
