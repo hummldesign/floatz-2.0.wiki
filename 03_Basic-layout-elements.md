@@ -22,7 +22,7 @@ The example shows the use of basic box elements. Each box is shown in a separate
   box 3
 </div>
 ```
-See the example in action: https://codepen.io/floatz/pen/yLNXpJp
+See it in action: https://codepen.io/floatz/pen/yLNXpJp
 
 ### Layouters
 
@@ -46,4 +46,4 @@ The example shows the use of layouters. All boxes are shown side by side in one 
   box 3
 </div>
 ```
-See the example in action: https://codepen.io/floatz/pen/QWbgadM
+See it in action: https://codepen.io/floatz/pen/QWbgadM
