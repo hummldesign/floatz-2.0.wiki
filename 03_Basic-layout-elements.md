@@ -1,6 +1,4 @@
-## Introduction
-
-Table of contents
+**Table of contents**
 * [Boxes](#boxes)
 * [Layouters](#layouters)
 * [Clearing the float](#clearing-the-float)
