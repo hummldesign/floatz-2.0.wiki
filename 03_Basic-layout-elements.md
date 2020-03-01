@@ -1,6 +1,11 @@
 ## Introduction
-## Basic elements
-### Boxes
+
+Table of contents
+* [Boxes](#boxes)
+* [Layouters](#layouters)
+* [Clearing the float](#clearing-the-float)
+
+## Boxes
 
 The basic layout element in floatz is a box. Boxes are left floated (this is where floatz got its name from) and are by default 100% wide.
 
@@ -37,7 +42,7 @@ Boxes can be easily customised with basic CSS.
 ```
 See it in action: https://codepen.io/floatz/pen/wvaepPd
 
-### Layouters
+## Layouters
 
 Layouters are used to customise the width of boxes in a layout - this is the way how multi column layouts are created. The floating behaviour ensures that boxes are shown next to each other. 
 
@@ -77,3 +82,6 @@ This example shows how the width of each box can be influenced using responsive 
 </div>
 ```
 See it in action: https://codepen.io/floatz/pen/rNVwpmZ
+
+## Clearing the float
+tbd
