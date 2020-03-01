@@ -1,4 +1,4 @@
-One of the core design goals of floatz 2.x was to completely avoid any runtime dependencies on third party libraries. During build time we are using the following tools to increase productivity and support modern browser technology:
+One of the core design goals of floatz 2.x was to completely avoid any runtime dependencies on third party libraries. For productivity reasons we are using the following open source tools during build time.
 
 # Open Source Software
 * [Google Closure Compiler](https://developers.google.com/closure/compiler) - JavaScript compiler for EcmaScript 6+ support
