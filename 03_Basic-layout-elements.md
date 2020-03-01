@@ -46,10 +46,10 @@ Layouters are used to customise the width of boxes in a layout - this is the way
 
 Responsive layouters are used to change the width of boxes according to specific screen sizes.
 
-| Layouter           | Description       | Parameter     | Values                                                   |
-| ------------------ | ----------------- | ------------- | -------------------------------------------------------- |
-| .flz-&lt;width&gt; | Standard layouter | width         | Value in %: *5, 10, 15, 20, 25, 30, 33, 35, 40, 45, 50, 55, 60, 65, 66, 70, 75, 80, 85, 90, 95, 100* |
-| .flz-&lt;width&gt;[-&lt;operator&gt;]-&lt;screensize&gt; | Responsive layouter | width<br>operator<br>screensize | Value in %<br />Less than equal (*lte*) or greater then equal (*gte*)<br> *XXS, XS, S, M, L, XL, XXL* |
+| Layouter           | Description       | Parameter and values                                     |
+| ------------------ | ----------------- | -------------------------------------------------------- |
+| .flz-&lt;width&gt; | Standard layouter | &lt;width&gt; - value in %: *5, 10, 15, 20, 25, 30, 33, 35, 40, 45, 50, 55, 60, 65, 66, 70, 75, 80, 85, 90, 95, 100* |
+| .flz-&lt;width&gt;[-&lt;operator&gt;]-&lt;screensize&gt; | Responsive layouter | &lt;width&gt; - Value in %<br />&lt;operator&gt; - Less than equal (*lte*) or greater then equal (*gte*)<br>&lt;screensize&gt; - *XXS, XS, S, M, L, XL, XXL* |
 
 The example shows the use of layouters. All boxes are shown side by side in one row.
 
@@ -85,12 +85,12 @@ See it in action: https://codepen.io/floatz/pen/rNVwpmZ
 
 By default all boxes left float next to each other as long as the sum of all layouters is 100%. In case a box should be manually forced into a new row, floatz overs the follwing classes:
 
-| Layouter           | Description               | Parameter     | Values                                            |
-| ------------------ | ------------------------- | ------------- | ------------------------------------------------- |
-| .flz-clear         | Clears the float of a box |               |                                                   |
-| .flz-clear[-&lt;operator&gt;]-&lt;screensize&gt; | Responsive clearing| operator<br>screensize | Less than equal (*lte*) or greater then equal (*gte*)<br> *XXS, XS, S, M, L, XL, XXL* |
+| Layouter           | Description               | Parameter and values                                            |
+| ------------------ | ------------------------- | --------------------------------------------------------------- |
+| .flz-clear         | Clears the float of a box |                                                                 |
+| .flz-clear[-&lt;operator&gt;]-&lt;screensize&gt; | Responsive clearing | &lt;operator&gt; - Less than equal (*lte*) or greater then equal (*gte*)<br>&lt;screensize&gt; *XXS, XS, S, M, L, XL, XXL* |
 
-The example shows how the last box is forced into the next line using *.flz-clear*.
+The example shows how the last box is forced into the next line by clearing the float.
 ```
 <div class="flz-box flz-33">
   box 1
