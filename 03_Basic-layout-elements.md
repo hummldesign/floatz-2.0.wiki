@@ -24,6 +24,19 @@ The example shows the use of basic box elements. Each box is shown in a separate
 ```
 See it in action: https://codepen.io/floatz/pen/yLNXpJp
 
+Boxes can be easily customised with basic CSS.
+```
+.header {
+  background-color: blue;
+  color: white;
+}
+...
+<div class="flz-box header">
+  box 1
+</div>
+```
+See it in action: https://codepen.io/floatz/pen/wvaepPd
+
 ### Layouters
 
 Layouters are used to customise the width of boxes in a layout - this is the way how multi column layouts are created. Responsive layouters are used to change the width of boxes according to specific screen sizes.
