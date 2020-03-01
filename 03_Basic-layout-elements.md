@@ -2,13 +2,48 @@
 ## Basic elements
 ### Boxes
 
+The basic layout element in floatz is a box. Boxes are left floated (this is where floatz got its name from) and are by default 100% wide.
+
 | Box            | Description            |
 | -------------- | ---------------------- |
 | .flz-box       | Box element            |
 | .flz-scrollbox | Scrollable box element |
 
+The example shows the use of basic box elements. Each box is shown in a separate line.
+
+```
+<div class="flz-box">
+  box 1
+</div>
+<div class="flz-box">
+  box 2
+</div>
+<div class="flz-box">
+  box 3
+</div>
+```
+See the example in action: https://codepen.io/floatz/pen/yLNXpJp
+
 ### Layouters
 
-| Layouter           | Width in %                                                                             |
-| ------------------ | -------------------------------------------------------------------------------------- |
-| .flz-&lt;width&gt; | 5, 10, 15, 20, 25, 30, 33, 35, 40, 45, 50, 55, 60, 65, 66, 70, 75, 80, 85, 90, 95, 100 |
+Layouters are used to customise the width of boxes in a layout - this is the way how multi column layouts are created. Responsive layouters are used to change the width of boxes according to specific screen sizes.
+
+| Layouter           | Description       | Parameter     | Values                                                   |
+| ------------------ | ----------------- | ------------- | -------------------------------------------------------- |
+| .flz-&lt;width&gt; | Standard layouter | width         | Value in %: *5, 10, 15, 20, 25, 30, 33, 35, 40, 45, 50, 55, 60, 65, 66, 70, 75, 80, 85, 90, 95, 100* |
+| .flz-&lt;width&gt;[-&lt;operator&gt;]-&lt;screensize&gt; | Responsive layouter | width<br>operator<br>screensize | Value in %<br />Less than equal (*lte*) or greater then equal (*gte*)<br> *XXS, XS, S, M, L, XL, XXL* |
+
+The example shows the use of layouters. All boxes are shown side by side in one row.
+
+```
+<div class="flz-box flz-33">
+  box 1
+</div>
+<div class="flz-box flz-33">
+  box 2
+</div>
+<div class="flz-box flz-33">
+  box 3
+</div>
+```
+See the example in action: https://codepen.io/floatz/pen/QWbgadM
