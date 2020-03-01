@@ -39,7 +39,9 @@ See it in action: https://codepen.io/floatz/pen/wvaepPd
 
 ### Layouters
 
-Layouters are used to customise the width of boxes in a layout - this is the way how multi column layouts are created. Responsive layouters are used to change the width of boxes according to specific screen sizes.
+Layouters are used to customise the width of boxes in a layout - this is the way how multi column layouts are created. The floating behaviour ensures that boxes are shown next to each other. 
+
+Responsive layouters are used to change the width of boxes according to specific screen sizes.
 
 | Layouter           | Description       | Parameter     | Values                                                   |
 | ------------------ | ----------------- | ------------- | -------------------------------------------------------- |
