@@ -46,7 +46,7 @@ The example shows the use of layouters. All boxes are shown side by side in one 
   box 3
 </div>
 ```
-See it in action: https://codepen.io/floatz/pen/rNVwpmZ
+See it in action: https://codepen.io/floatz/pen/QWbgadM
 
 This example shows how the width of each box can be influenced using responsive layouters. Starting with medium (M) screens the first two boxes are shown side by side with 50% and the last box gets 100%. Below and equal extra small (XS) screens all boxes get 100%.
 
@@ -61,4 +61,4 @@ This example shows how the width of each box can be influenced using responsive 
   box 3
 </div>
 ```
-See it in action: https://codepen.io/floatz/pen/QWbgadM
+See it in action: https://codepen.io/floatz/pen/rNVwpmZ
