@@ -90,7 +90,7 @@ By default all boxes left float next to each other as long as the sum of all lay
 | .flz-clear         | Clears the float of a box |                                                                 |
 | .flz-clear[-&lt;operator&gt;]-&lt;screensize&gt; | Responsive clearing | &lt;operator&gt; - Less than equal (*lte*) or greater then equal (*gte*)<br>&lt;screensize&gt; *XXS, XS, S, M, L, XL, XXL* |
 
-The need for clearing the float gets relevant when boxes contain some content and as a result each box gets a different height. Because left floating boxes ALWAYS float to the top left, it can happen that a box that should appear in the next row floats into the first row.
+The need for clearing the float gets relevant when boxes contain some content and as a result each box has a different height. Because left floating boxes ALWAYS float to the top left, it can happen that a box that should appear in the next row floats into the first row.
 
 ```
 <!-- First row -->
