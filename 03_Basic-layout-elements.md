@@ -130,7 +130,7 @@ The last box can be pushed into the next row by clearing the float.
 ```
 See it in action: https://codepen.io/floatz/pen/dyozbKW
 
-Another solution to hinder boxes floating to undesired positions is to use nested boxes instead of clearing.
+Another solution to hinder boxes floating to undesired positions is to use nested boxes instead of clearing. It adds some extra markup to the page but is the most secure option.
 ```
 <!-- First row -->
 <div class="flz-box">
