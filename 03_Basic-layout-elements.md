@@ -1,4 +1,4 @@
-Table of contents
+**Table of contents**
 * [Boxes](#boxes)
 * [Layouters](#layouters)
 * [Clearing the float](#clearing-the-float)
@@ -83,28 +83,72 @@ See it in action: https://codepen.io/floatz/pen/rNVwpmZ
 
 ## Clearing the float
 
-By default all boxes left float next to each other as long as the sum of all layouters is 100%. In case a box should be manually forced into a new row, floatz overs the follwing classes:
+By default all boxes left float next to each other as long as the sum of all layouters is 100%. In case a box should be manually forced into a new row, floatz offers the follwing classes:
 
 | Layouter           | Description               | Parameter and values                                            |
 | ------------------ | ------------------------- | --------------------------------------------------------------- |
 | .flz-clear         | Clears the float of a box |                                                                 |
 | .flz-clear[-&lt;operator&gt;]-&lt;screensize&gt; | Responsive clearing | &lt;operator&gt; - Less than equal (*lte*) or greater then equal (*gte*)<br>&lt;screensize&gt; *XXS, XS, S, M, L, XL, XXL* |
 
-The example shows how the last box is forced into the next line by clearing the float.
+The need for clearing the float gets relevant when boxes contain some content and as a result each box gets a different height. Because left floating boxes ALWAYS float to the top left, it can happen that a box that should appear in the next row floats into the first row.
+
 ```
+<!-- First row -->
 <div class="flz-box flz-33">
-  box 1
+  Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. 
 </div>
 <div class="flz-box flz-33">
-  box 2
+  Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ...
 </div>
+<div class="flz-box flz-33">
+  Lorem ipsum dolor sit amet, consetetur sadipscing elitr ...
+</div>
+<!-- Second row -->
+<div class="flz-box flz-33">
+  Lorem ipsum dolor sit amet, consetetur sadipscing elitr ...
+</div>
+```
+See it in action: https://codepen.io/floatz/pen/bGdrbqK
+
+The last box can be pushed into the next row by clearing the float.
+
+```
+<!-- First row -->
+<div class="flz-box flz-33">
+  ...
+</div>
+<div class="flz-box flz-33">
+  ...
+</div>
+<div class="flz-box flz-33">
+  ...
+</div>
+<!-- Second row -->
 <div class="flz-box flz-33 flz-clear">
-  box 3
+  ...
 </div>
 ```
-See it in action: https://codepen.io/floatz/pen/MWworBP
+See it in action: https://codepen.io/floatz/pen/dyozbKW
 
-TBD:
-* Float of boxes with uneven heights
-* Nesting boxes to clear the float
-
+Another solution to avoid boxes floating to undesired positions is to use nested boxes instead of clearing.
+```
+<!-- First row -->
+<div class="flz-box flz-nospacer">
+  <div class="flz-box flz-33">
+    ...
+  </div>
+  <div class="flz-box flz-33">
+    ...
+  </div>
+  <div class="flz-box flz-33">
+    ...
+  </div>
+</div>
+<!-- Second row -->
+<div class="flz-box">
+  <div class="flz-box flz-33">
+    ...
+  </div>
+</div>
+```
+See it in action: https://codepen.io/floatz/pen/zYGdOmr
