@@ -133,7 +133,7 @@ See it in action: https://codepen.io/floatz/pen/dyozbKW
 Another solution to hinder boxes floating to undesired positions is to use nested boxes instead of clearing.
 ```
 <!-- First row -->
-<div class="flz-box flz-nospacer">
+<div class="flz-box">
   <div class="flz-box flz-33">
     ...
   </div>
