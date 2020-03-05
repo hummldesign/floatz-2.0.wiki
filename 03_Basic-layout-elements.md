@@ -2,6 +2,8 @@
 * [Boxes](#boxes)
 * [Layouters](#layouters)
 * [Clearing the float](#clearing-the-float)
+* [Whitespace](#whitespace)
+* [Layout examples](#layout-examples)
 
 ## Boxes
 
@@ -153,8 +155,8 @@ Another solution to hinder boxes floating to undesired positions is to use neste
 ```
 See it in action: https://codepen.io/floatz/pen/zYGdOmr
 
-## Dealing with whitespace
+## Whitespace
 
-
+## Layout examples
 
 
