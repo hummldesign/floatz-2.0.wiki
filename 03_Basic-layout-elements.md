@@ -83,7 +83,7 @@ See it in action: https://codepen.io/floatz/pen/rNVwpmZ
 
 ## Clearing the float
 
-By default all boxes left float next to each other as long as the sum of all layouters is 100%. In case a box should be manually forced into a new row, floatz offers the follwing classes:
+By default all boxes left float next to each other into the same row as long as the sum of all layouters is 100%. In case a box should be manually forced into a new row, floatz offers the follwing classes:
 
 | Layouter           | Description               | Parameter and values                                            |
 | ------------------ | ------------------------- | --------------------------------------------------------------- |
