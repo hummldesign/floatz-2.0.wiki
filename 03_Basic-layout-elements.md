@@ -152,3 +152,9 @@ Another solution to hinder boxes floating to undesired positions is to use neste
 </div>
 ```
 See it in action: https://codepen.io/floatz/pen/zYGdOmr
+
+## Dealing with whitespace
+
+
+
+
