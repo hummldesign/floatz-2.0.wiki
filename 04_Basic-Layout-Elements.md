@@ -2,7 +2,7 @@
 * [Boxes](#boxes)
 * [Layouters](#layouters)
 * [Clearing the float](#clearing-the-float)
-* [Whitespace](#whitespace)
+* [Whitespace](#whitespace-handling)
 * [Layout examples](#layout-examples)
 
 ## Boxes
@@ -155,7 +155,48 @@ Another solution to hinder boxes floating to undesired positions is to use neste
 ```
 See it in action: https://codepen.io/floatz/pen/zYGdOmr
 
-## Whitespace
+## Whitespace handling
+
+As described under [[Basic Concepts|03_Basic Concepts]][] each block element in floatz gets a padding by default. This includes boxes as well. As soon as block elements are nested multiple times the padding adds up in an undesirable way.
+
+The example shows two 50% boxes containing headers, paragraphs and lists which form a nice whitespace of 1em in total between each element. Because the body itself also has a padding the whitespace gets slightly too big.
+
+```
+<div class="flz-box flz-50">
+  <h1>This is a headline</h1>
+  <p>
+    ...
+  </p>
+  <ul>
+    <li>List item</li>
+    <li>List item</li>
+    <li>List item</li>
+    <li>List item</li>
+  </ul>
+  <h2>This is a headline</h2>
+  <p>
+    ...
+  </p>
+</div>
+<div class="flz-box flz-50">
+  <h1>This is a headline</h1>
+  <p>
+    ...
+  </p>
+  <ul>
+    <li>List item</li>
+    <li>List item</li>
+    <li>List item</li>
+    <li>List item</li>
+  </ul>
+  <h2>This is a headline</h2>
+  <p>
+    ...
+  </p>
+</div>
+
+```
+See it in action: https://codepen.io/floatz/pen/PoqOOoO
 
 ## Layout examples
 
