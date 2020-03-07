@@ -2,7 +2,7 @@
 * [Boxes](#boxes)
 * [Layouters](#layouters)
 * [Clearing the float](#clearing-the-float)
-* [Whitespace](#whitespace-handling)
+* [Whitespace handling](#whitespace-handling)
 * [Layout examples](#layout-examples)
 
 ## Boxes
