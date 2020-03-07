@@ -210,8 +210,56 @@ To solve this situation floatz provides a specific class to remove the auto-whit
 ```
 See it in action: https://codepen.io/floatz/pen/KKpyyqY
 
-## Layout examples
+## Layout example
 
-https://codepen.io/floatz/pen/PoqOOJe
+The following example shows how boxes and whitespaces are used to create more complex and practical layouts.
 
-
+```
+<body class="flz-nospacer">
+  <header class="flz-box">
+    <p>Header</p>
+  </header>
+  <nav class="flz-box">
+    <p>Navigation</p>
+  </nav>
+  <aside class="flz-box flz-25">
+    <p>
+      Side Menu
+    </p>
+  </aside>
+  <main class="flz-box flz-75 flz-nospacer">
+    <div class="flz-box">
+      <h1>Headline</h1>
+      <p>
+       ...
+      </p>
+    </div>
+    <div class="flz-box flz-50">
+      <h1>Headline</h1>
+      <p>
+       ...
+      </p>
+      <h2>Headline</h2>
+      <p>
+       ...
+      </p>
+    </div>
+    <div class="flz-box flz-50">
+      <h1>Headline</h1>
+      <p>
+       ...
+      </p>
+      <h2>Headline</h2>
+        <p>
+         ...
+        </p>
+    </div>
+  </main>
+  <footer class="flz-box">
+    <p>
+      Footer
+    </p>
+  </footer>
+</body>
+```
+See it in action: https://codepen.io/floatz/pen/PoqOOJe
