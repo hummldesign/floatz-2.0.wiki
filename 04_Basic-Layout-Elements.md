@@ -215,50 +215,42 @@ See it in action: https://codepen.io/floatz/pen/KKpyyqY
 The following example shows how boxes and whitespaces are used to create more complex layouts based on a classic page layout scenario.
 
 ```
-<body class="flz-nospacer">
+<body>
   <header class="flz-box">
-    <p>Header</p>
+    Header
   </header>
   <nav class="flz-box">
-    <p>Navigation</p>
+    Navigation
   </nav>
-  <aside class="flz-box flz-25">
-    <p>
-      Side Menu
-    </p>
-  </aside>
-  <main class="flz-box flz-75 flz-nospacer">
-    <div class="flz-box">
-      <h1>Headline</h1>
+  <main class="flz-box flz-nospacer">
+    <aside class="flz-box flz-25 flz-nospacer">
       <p>
-       ...
+        Side Menu
       </p>
-    </div>
-    <div class="flz-box flz-50">
-      <h1>Headline</h1>
-      <p>
-       ...
-      </p>
-      <h2>Headline</h2>
-      <p>
-       ...
-      </p>
-    </div>
-    <div class="flz-box flz-50">
-      <h1>Headline</h1>
-      <p>
-       ...
-      </p>
-      <h2>Headline</h2>
-      <p>
-       ...
-      </p>
-    </div>
+    </aside>
+    <article class="flz-box flz-75 flz-nospacer">
+      <div class="flz-box flz-nospacer">
+        <h1>Headline</h1>
+        <p>
+          Lorem ipsum dolor sit amet ...
+        </p>
+      </div>
+      <div class="flz-box flz-50 flz-nospacer">
+        <h1>Headline</h1>
+        <p>
+          Lorem ipsum dolor sit amet ...
+        </p>
+      </div>
+      <div class="flz-box flz-50 flz-nospacer">
+        <h1>Headline</h1>
+        <p>
+          Lorem ipsum dolor sit amet ...
+        </p>
+      </div>
+    </article>
   </main>
   <footer class="flz-box">
-    <p>
-      Footer
-    </p>
+    Footer
   </footer>
 </body>
 ```
