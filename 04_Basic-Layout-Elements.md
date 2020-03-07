@@ -157,7 +157,7 @@ See it in action: https://codepen.io/floatz/pen/zYGdOmr
 
 ## Whitespace handling
 
-As described under [[Basic Concepts|03_Basic Concepts]][] each block element in floatz gets a padding by default. This includes boxes as well. As soon as block elements are nested multiple times the padding adds up in an undesirable way.
+As described under [[Basic Concepts|03_Basic Concepts]] each block element in floatz gets a padding by default. This includes boxes as well. As soon as block elements are nested multiple times the padding adds up in an undesirable way.
 
 The example shows two 50% boxes containing headers, paragraphs and lists which form a nice whitespace of 1em in total between each element. Because the body itself also has a padding the whitespace gets slightly too big.
 
