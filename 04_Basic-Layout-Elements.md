@@ -212,7 +212,7 @@ See it in action: https://codepen.io/floatz/pen/KKpyyqY
 
 ## Layout example
 
-The following example shows how boxes and whitespaces are used to create more complex and practical layouts.
+The following example shows how boxes and whitespaces are used to create more complex layouts based on a classic page layout scenario.
 
 ```
 <body class="flz-nospacer">
