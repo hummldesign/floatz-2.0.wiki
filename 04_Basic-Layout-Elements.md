@@ -198,7 +198,7 @@ The example shows two 50% boxes containing headers, paragraphs and lists which f
 ```
 See it in action: https://codepen.io/floatz/pen/PoqOOoO
 
-To solve this situation floatz provides a specific class to remove the whitespace. The adapted example shows how the whitespace can be removed from the boxes using *flz-nospacer*.
+To solve this situation floatz provides a specific class to remove the auto-whitespace. The improved example shows how the padding can be removed from the boxes using *flz-nospacer*.
 
 ```
 <div class="flz-box flz-50 flz-nospacer">
