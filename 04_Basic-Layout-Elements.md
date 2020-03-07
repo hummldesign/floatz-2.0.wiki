@@ -250,9 +250,9 @@ The following example shows how boxes and whitespaces are used to create more co
        ...
       </p>
       <h2>Headline</h2>
-        <p>
-         ...
-        </p>
+      <p>
+       ...
+      </p>
     </div>
   </main>
   <footer class="flz-box">
