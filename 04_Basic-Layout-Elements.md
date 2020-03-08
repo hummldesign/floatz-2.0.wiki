@@ -7,13 +7,11 @@
 
 ## Boxes
 
-The basic layout element in floatz is a box. Boxes are left floated (this is where floatz got its name from) and are by default 100% wide.
-
-| Box            | Description            |
-| -------------- | ---------------------- |
-| .flz-box       | Box element            |
-| .flz-scrollbox | Scrollable box element |
-
+The basic layout element in **floatz** is a box. Boxes are left floated (this is where **floatz** got its name from) and are by default 100% wide.
+```
+.flz-box
+.flz-scrollbox
+```
 The example shows the use of basic box elements. Each box is shown in a separate line.
 
 ```
@@ -29,7 +27,7 @@ The example shows the use of basic box elements. Each box is shown in a separate
 ```
 See it in action: https://codepen.io/floatz/pen/yLNXpJp
 
-Boxes can be easily customised with basic CSS.
+Boxes can be easily customized with basic CSS.
 ```
 .header {
   background-color: blue;
@@ -44,7 +42,7 @@ See it in action: https://codepen.io/floatz/pen/wvaepPd
 
 ## Layouters
 
-Layouters are used to customise the width of boxes in a layout - this is the way how multi column layouts are created. The floating behaviour ensures that boxes are shown next to each other. 
+Layouters are used to customize the width of boxes in a layout - this is the way how multi column layouts are created. The floating behavior ensures that boxes are shown next to each other. 
 
 Responsive layouter variants are used to change the width of boxes according to specific screen sizes.
 
@@ -164,7 +162,7 @@ See it in action: https://codepen.io/floatz/pen/zYGdOmr
 
 ## Whitespace handling
 
-As described under [[Basic Concepts|02_Basic Concepts]] each block element in floatz gets a padding by default. This includes boxes as well. As soon as block elements are nested multiple times the padding adds up in an undesirable way.
+As described under [[Basic Concepts|02_Basic Concepts]] each block element in **floatz** gets a padding by default. This includes boxes as well. As soon as block elements are nested multiple times the padding adds up in an undesirable way.
 
 The example shows two 50% boxes containing headers, paragraphs and lists which form a nice whitespace of 1em in total between each element. Because the body itself also has a padding the whitespace gets slightly too big.
 
@@ -205,7 +203,11 @@ The example shows two 50% boxes containing headers, paragraphs and lists which f
 ```
 See it in action: https://codepen.io/floatz/pen/PoqOOoO
 
-To solve this situation floatz provides a specific class to remove the auto-whitespace. The improved example shows how the padding can be removed from the boxes using *flz-nospacer*.
+To solve this situation **floatz** provides a specific class to remove the auto-whitespace. 
+```
+.flz-nospacer
+```
+The improved example shows how the padding can be removed from the boxes using this class.
 
 ```
 <div class="flz-box flz-50 flz-nospacer">
