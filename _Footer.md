@@ -1,0 +1,1 @@
+Copyright &copy; 2010-2020 by elementals.io
