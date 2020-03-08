@@ -46,11 +46,16 @@ See it in action: https://codepen.io/floatz/pen/wvaepPd
 
 Layouters are used to customise the width of boxes in a layout - this is the way how multi column layouts are created. The floating behaviour ensures that boxes are shown next to each other. 
 
-Responsive layouters are used to change the width of boxes according to specific screen sizes.
+Responsive layouter variants are used to change the width of boxes according to specific screen sizes.
 
-| Layouter           | Description       | Parameter and values                                     |
-| ------------------ | ----------------- | -------------------------------------------------------- |
-| .flz-&lt;width&gt;[-&lt;operator&gt;][-&lt;screensize&gt;] | Layouter | Mandatory: &lt;width&gt; - Value in % *5, 10, 15, 20, 25, 30, 33, 35, 40, 45, 50, 55, 60, 65, 66, 70, 75, 80, 85, 90, 95, 100* <br />Optional: &lt;operator&gt; - Less than equal (*lte*) or greater then equal (*gte*)<br>Optional: &lt;screensize&gt; - *XXS, XS, S, M, L, XL, XXL* |
+```
+.flz-<width>[-<operator>][-<screensize>]
+```
+| Parameter    | Mandatory | Values                                                   |
+| ------------ | --------- | -------------------------------------------------------- |
+| &lt;width&gt;      | yes       | Width in %: *5, 10, 15, 20, 25, 30, 33, 35, 40, 45, 50, 55, 60, 65, 66, 70, 75, 80, 85, 90, 95, 100* |
+| &lt;operator&gt;   | no        | Less than or equal: *lte*, greater than or equal: *gte* |
+| &lt;screensize&gt; | no        | Screen size / breakpoint: *xxs, xs, s, m, l, xl, xxl* |
 
 The example shows the use of layouters. All boxes are shown side by side in one row.
 
@@ -84,12 +89,15 @@ See it in action: https://codepen.io/floatz/pen/rNVwpmZ
 
 ## Clearing the float
 
-By default all boxes left float next to each other into the same row as long as the sum of all layouters is 100%. In case a box should be manually forced into a new row, floatz offers the follwing classes:
+By default all boxes left float next to each other into the same row as long as the sum of all layouters is 100%. In case a box should be manually forced into a new row, **floatz** offers the following classes:
 
-| Layouter           | Description               | Parameter and values                                            |
-| ------------------ | ------------------------- | --------------------------------------------------------------- |
-| .flz-clear         | Clears the float of a box |                                                                 |
-| .flz-clear[-&lt;operator&gt;]-&lt;screensize&gt; | Responsive clearing | &lt;operator&gt; - Less than equal (*lte*) or greater then equal (*gte*)<br>&lt;screensize&gt; *XXS, XS, S, M, L, XL, XXL* |
+```
+.flz-clear[-<operator>][-<screensize>]
+```
+| Parameter          | Mandatory | Values                                                   |
+| ------------------ | --------- | -------------------------------------------------------- |
+| &lt;operator&gt;   | no        | Less than or equal: *lte*, greater than or equal: *gte* |
+| &lt;screensize&gt; | no        | Screen size / breakpoint: *xxs, xs, s, m, l, xl, xxl* |
 
 The need for clearing the float gets relevant when boxes contain some content and as a result each box has a different height. Because left floating boxes ALWAYS float to the top left, it can happen that a box that should appear in the next row floats into the first row.
 
