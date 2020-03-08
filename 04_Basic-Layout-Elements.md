@@ -50,8 +50,7 @@ Responsive layouters are used to change the width of boxes according to specific
 
 | Layouter           | Description       | Parameter and values                                     |
 | ------------------ | ----------------- | -------------------------------------------------------- |
-| .flz-&lt;width&gt; | Standard layouter | &lt;width&gt; - value in %: *5, 10, 15, 20, 25, 30, 33, 35, 40, 45, 50, 55, 60, 65, 66, 70, 75, 80, 85, 90, 95, 100* |
-| .flz-&lt;width&gt;[-&lt;operator&gt;]-&lt;screensize&gt; | Responsive layouter | &lt;width&gt; - Value in %<br />Optional: &lt;operator&gt; - Less than equal (*lte*) or greater then equal (*gte*)<br>&lt;screensize&gt; - *XXS, XS, S, M, L, XL, XXL* |
+| .flz-&lt;width&gt;[-&lt;operator&gt;][-&lt;screensize&gt;] | Layouter | Mandatory: &lt;width&gt; - Value in % *5, 10, 15, 20, 25, 30, 33, 35, 40, 45, 50, 55, 60, 65, 66, 70, 75, 80, 85, 90, 95, 100* <br />Optional: &lt;operator&gt; - Less than equal (*lte*) or greater then equal (*gte*)<br>Optional: &lt;screensize&gt; - *XXS, XS, S, M, L, XL, XXL* |
 
 The example shows the use of layouters. All boxes are shown side by side in one row.
 
