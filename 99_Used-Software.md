@@ -1,3 +1,5 @@
+![](https://github.com/floatzcss/floatz/blob/master/wiki/logo.png)
+
 One of the core design goals of floatz 2+ was to completely avoid any runtime dependencies on third party libraries. For productivity reasons we are using the following open source tools during build time.
 
 # Software / Open Source Software
