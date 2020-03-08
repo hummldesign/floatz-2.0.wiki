@@ -1,3 +1,5 @@
+![](https://github.com/floatzcss/floatz/blob/master/wiki/logo.png)
+
 **Table of contents**
 * [Boxes](#boxes)
 * [Layouters](#layouters)
