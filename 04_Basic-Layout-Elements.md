@@ -89,7 +89,7 @@ See it in action: https://codepen.io/floatz/pen/rNVwpmZ
 
 ## Clearing the float
 
-By default all boxes float left next to each other into the same row as long as the sum of all layouters is 100%. As soon as the sun is above 100% boxes float to a new row. In case a box should be manually forced into a new row, **floatz** offers the following classes:
+By default all boxes float left next to each other into the same row as long as the sum of all layouters is 100%. As soon as the sum is above 100% boxes float to a new row. In case a box should be manually forced into a new row, **floatz** offers the following classes:
 
 ```
 .flz-clear[-<operator>][-<screensize>]
