@@ -89,7 +89,7 @@ See it in action: https://codepen.io/floatz/pen/rNVwpmZ
 
 ## Clearing the float
 
-By default all boxes left float next to each other into the same row as long as the sum of all layouters is 100%. In case a box should be manually forced into a new row, **floatz** offers the following classes:
+By default all boxes float left next to each other into the same row as long as the sum of all layouters is 100%. In case a box should be manually forced into a new row, **floatz** offers the following classes:
 
 ```
 .flz-clear[-<operator>][-<screensize>]
@@ -119,7 +119,7 @@ The need for clearing the float gets relevant when boxes contain some content an
 ```
 See it in action: https://codepen.io/floatz/pen/bGdrbqK
 
-The last box can be pushed into the next row by clearing the float.
+The last box can be forced into a next row by clearing the float.
 
 ```
 <!-- First row -->
