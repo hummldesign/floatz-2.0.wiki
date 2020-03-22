@@ -1,4 +1,4 @@
-![](https://github.com/floatzcss/floatz/blob/master/wiki/logo.png)
+![](https://github.com/floatzcss/floatz/blob/master/wiki/logo.png) floatz 2.0
 
 **Table of contents**
 * [Boxes](#boxes)
