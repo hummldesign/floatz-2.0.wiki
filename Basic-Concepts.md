@@ -1,1 +1,1 @@
-Welcome to the floatz-2.0 wiki!
+![](https://github.com/floatzcss/floatz/blob/master/wiki/logo.png)
