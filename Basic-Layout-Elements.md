@@ -104,6 +104,8 @@ By default all boxes float left next to each other into the same row as long as 
 
 The need for clearing the float gets relevant when boxes contain some content and as a result each box has a different height. Because left floating boxes ALWAYS float to the top left, it can happen that a box that should appear in the next row floats into the first row.
 
+![Clearing the float I](https://user-images.githubusercontent.com/7689394/77254789-7349cd00-6c63-11ea-928d-84d31a28a3b1.png)
+
 ```
 <!-- First row -->
 <div class="flz-box flz-33">
@@ -123,6 +125,8 @@ The need for clearing the float gets relevant when boxes contain some content an
 See it in action: https://codepen.io/floatz/pen/bGdrbqK
 
 The last box can be forced into a next row by clearing the float.
+
+![Clearing the float II](https://user-images.githubusercontent.com/7689394/77254788-72b13680-6c63-11ea-9f3c-e65b4d105aa4.png)
 
 ```
 <!-- First row -->
