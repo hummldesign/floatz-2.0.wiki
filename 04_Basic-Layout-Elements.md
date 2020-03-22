@@ -1,5 +1,5 @@
 ![](https://github.com/floatzcss/floatz/blob/master/wiki/logo.png) 
-# floatz | Basic Layout Elements
+# Basic Layout Elements
 
 **Table of contents**
 * [Boxes](#boxes)
