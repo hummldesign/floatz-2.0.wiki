@@ -14,6 +14,7 @@ The basic layout element in **floatz** is a box. Boxes are left floated (this is
 ```
 The example shows the use of basic box elements. Each box is shown in a separate line.
 
+![Boxes](https://user-images.githubusercontent.com/39214572/77254245-24e6ff00-6c60-11ea-8de0-74c8cab21505.png)
 ```
 <div class="flz-box">
   box 1
@@ -57,6 +58,8 @@ Responsive layouter variants are used to change the width of boxes according to 
 
 The example shows the use of layouters. All boxes are shown side by side in one row.
 
+![Layouter](https://user-images.githubusercontent.com/39214572/77254244-24e6ff00-6c60-11ea-85a7-82e6156e8af5.png)
+
 ```
 <div class="flz-box flz-33">
   box 1
@@ -71,6 +74,8 @@ The example shows the use of layouters. All boxes are shown side by side in one 
 See it in action: https://codepen.io/floatz/pen/QWbgadM
 
 This example shows how the width of each box can be influenced using responsive layouters.
+
+![Responsive Layouter](https://user-images.githubusercontent.com/39214572/77254243-244e6880-6c60-11ea-95c7-0ae4cbb098b7.png)
 
 ```
 <div class="flz-box flz-33 flz-50-lte-m flz-100-lte-xs">
