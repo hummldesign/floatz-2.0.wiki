@@ -1,6 +1,3 @@
-![](https://github.com/floatzcss/floatz/blob/master/wiki/logo.png) 
-# Basic Layout Elements
-
 **Table of contents**
 * [Boxes](#boxes)
 * [Layouters](#layouters)
