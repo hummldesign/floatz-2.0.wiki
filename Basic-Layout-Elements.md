@@ -216,13 +216,13 @@ See it in action: https://codepen.io/floatz/pen/PoqOOoO
 
 To solve this situation **floatz** provides a specific class to remove the auto-whitespace.
 
-![Whitespace II](https://user-images.githubusercontent.com/7689394/77716179-d463fe80-6fdd-11ea-9345-db468f169466.png)
- 
 ```
 .flz-nospacer
 ```
 The improved example shows how the padding can be removed from the boxes using this class.
 
+![Whitespace II](https://user-images.githubusercontent.com/7689394/77716179-d463fe80-6fdd-11ea-9345-db468f169466.png)
+ 
 ```
 <div class="flz-box flz-50 flz-nospacer">
   ...
