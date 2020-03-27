@@ -175,7 +175,7 @@ As described under [[Basic Concepts]] each block element in **floatz** gets a pa
 
 The example shows two 50% boxes containing headers, paragraphs and lists which form a nice whitespace of 1em in total between each element. Because the body itself also has a padding the whitespace gets slightly too big.
 
-![Whitespace I](https://user-images.githubusercontent.com/7689394/77255451-c6be1a00-6c67-11ea-8ef3-b9e8cf91b1f0.png)
+![Whitespace I](https://user-images.githubusercontent.com/7689394/77716181-d4fc9500-6fdd-11ea-9205-b15ae594cd47.png)
 
 ```
 <div class="flz-box flz-50">
