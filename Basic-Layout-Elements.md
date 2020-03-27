@@ -173,7 +173,7 @@ See it in action: https://codepen.io/floatz/pen/zYGdOmr
 
 As described under [[Basic Concepts]] each block element in **floatz** gets a padding by default. This includes boxes as well. As soon as block elements are nested multiple times the padding adds up in an undesirable way.
 
-The example shows two 50% boxes containing headers, paragraphs and lists which form a nice whitespace of 1em in total between each element. Because the body itself also has a padding the whitespace gets slightly too big.
+The example shows two 50% boxes containing headers, paragraphs and lists which form a nice vertical whitespace of 1em in total between each element. Because the body itself also has a padding the horizontal whitespace gets slightly too big.
 
 ![Whitespace I](https://user-images.githubusercontent.com/7689394/77716181-d4fc9500-6fdd-11ea-9205-b15ae594cd47.png)
 
