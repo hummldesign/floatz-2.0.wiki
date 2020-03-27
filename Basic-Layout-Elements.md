@@ -237,6 +237,8 @@ See it in action: https://codepen.io/floatz/pen/KKpyyqY
 
 The following example shows how boxes and whitespaces are used to create more complex layouts based on a classic page layout scenario.
 
+![Layout Example](https://user-images.githubusercontent.com/7689394/77717044-c44d1e80-6fdf-11ea-83ab-0e0a74658f09.png)
+
 ```
 <body>
   <header class="flz-box">
